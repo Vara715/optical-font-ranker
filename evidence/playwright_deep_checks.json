@@ -1,0 +1,185 @@
+{
+  "landing_after_scroll_imgs": [
+    {
+      "src": "/logo.svg",
+      "complete": true,
+      "naturalWidth": 512,
+      "loading": null
+    },
+    {
+      "src": "/landing/neu-hero-archway.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": null
+    },
+    {
+      "src": "/landing/neu-gallery-poster.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/neu-gallery-poster.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/neu-hero-archway.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/neu-cap-storefront.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/neu-cap-proof.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/neu-cap-vinyl.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/neu-cap-canister.jpg",
+      "complete": true,
+      "naturalWidth": 1280,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/notes_before.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/notes_after.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/chalkboard_before.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/chalkboard_after.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/thumbnail_before.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/thumbnail_after.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/poster_before.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/landing/usecases/poster_after.jpg",
+      "complete": true,
+      "naturalWidth": 960,
+      "loading": "lazy"
+    },
+    {
+      "src": "/logo.svg",
+      "complete": true,
+      "naturalWidth": 512,
+      "loading": null
+    }
+  ],
+  "pricing_slider_full": [
+    {
+      "val": 3,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nMicro Top-Up\n3 generations\n\u20b999\n\u20b969\n\u20b923.0 / gen\n\nSave 84% vs ~\u20b9425 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 3 generations \u2014 \u20b969\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 5,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nMicro Top-Up\n5 generations\n\u20b9159\n\u20b9111\n\u20b922.2 / gen\n\nSave 74% vs ~\u20b9425 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 5 generations \u2014 \u20b9111\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 10,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nQuick Pack\n10 generations\n\u20b9279\n\u20b9195\n\u20b919.5 / gen\n\nSave 67% vs ~\u20b9594 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 10 generations \u2014 \u20b9195\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 25,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nStarter Value\n25 generations\n\u20b9499\n\u20b9349\n\u20b914.0 / gen\n\nSave 61% vs ~\u20b9899 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 25 generations \u2014 \u20b9349\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 50,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nStarter Value\n50 generations\n\u20b9849\n\u20b9594\n\u20b911.9 / gen\n\nSave 56% vs ~\u20b91,350 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 50 generations \u2014 \u20b9594\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 100,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nPro Volume\n100 generations\n\u20b91,399\n\u20b9979\n\u20b99.8 / gen\n\nSave 47% vs ~\u20b91,850 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 100 generations \u2014 \u20b9979\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 200,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nPro Volume\n200 generations\n\u20b92,299\n\u20b91,609\n\u20b98.0 / gen\n\nSave 50% vs ~\u20b93,200 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 200 generations \u2014 \u20b91,609\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 300,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nStudio Scale\n300 generations\n\u20b92,999\n\u20b92,099\n\u20b97.0 / gen\n\nSave 50% vs ~\u20b94,200 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 300 generations \u2014 \u20b92,099\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    },
+    {
+      "val": 500,
+      "card": "CHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nStudio Scale\n500 generations\n\u20b94,499\n\u20b93,149\n\u20b96.3 / gen\n\nSave 52% vs ~\u20b96,500 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 500 generations \u2014 \u20b93,149\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razorpay UPI / Card delivery\nGet Pro Pack\nSTUDIO PACK\n30% OFF \u00b7 BIG PACK\n\u20b92,099\n\u20b92,999\n/ 300 generations\n\u20b97.0/gen\n300 full-resolution 4K exports\n70% volume discount per generation\nPriority optical reconstruction queue\nFull commercial rights & GST invoice\nGet Studio Pack\nCOMPANY\nENTERPRISE\nContact Us\nCustom package\nCustom volume & team access\nDedicated onboarding & support\nCustom billing & GST invoicing\nDiscussed directly with our team\nContact Us\n1:1 Original Resolution & 4K Export\nOptical Font Matching\nCredits Never Expire\nAuto-Refund on Failed Exports\nFAQ\nCommon questions\nHow many free credits do I get when I sign up?\n\nEvery new account automatically receives 2 free upload credits. Each uploaded image or analyzed PDF page uses 1 credit, and re-editing or re-downloading your saved project is always free.\n\nWhat happens if an upload fails?\nDo purchased credits expire?\nAre commercial rights included on exported images?"
+    }
+  ],
+  "studio_bad_project_text": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nNot a Textora project (missing-schemaVersion)\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy",
+  "auth_invalid_input_text": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nNot a Textora project (missing-schemaVersion)\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy\nSign in to TypeInPic\n\nIncludes 2 free upload credits on signup\n\nContinue with Google\nor email\nForgot password?\nSign In\n\nDon't have an account? Sign up free",
+  "localized_routes": {
+    "/es": {
+      "status": 200,
+      "htmlLang": "en",
+      "h1": "Edita Texto en Im\u00e1genes. Conserva la Fuente Exacta."
+    },
+    "/pt": {
+      "status": 200,
+      "htmlLang": "en",
+      "h1": "Edite Texto em Imagens. Mantenha a Fonte Exata."
+    },
+    "/id": {
+      "status": 200,
+      "htmlLang": "en",
+      "h1": "Edit Teks di Gambar. Pertahankan Font Asli."
+    },
+    "/hi": {
+      "status": 200,
+      "htmlLang": "en",
+      "h1": "\u092b\u094b\u091f\u094b \u092e\u0947\u0902 \u091f\u0947\u0915\u094d\u0938\u094d\u091f \u090f\u0921\u093f\u091f \u0915\u0930\u0947\u0902\u0964 \u0935\u0939\u0940 \u0905\u0938\u0932\u0940 \u092b\u0949\u0928\u094d\u091f \u0930\u0916\u0947\u0902\u0964"
+    },
+    "/blog": {
+      "status": 200,
+      "htmlLang": "en",
+      "h1": "Real stories, typography traps, and notes from building TypeInPic."
+    },
+    "/font-finder": {
+      "status": 200,
+      "htmlLang": "en",
+      "h1": "Identify the Font in Any Image \u2014 Then Edit With It."
+    }
+  },
+  "mobile_menu_open_text": "TypeInPic\nEDIT TEXT IN PICTURES\nFeatures\nHow It Works\nUse Cases\nPricing\nBlog\nResources\nSign In\nOpen Studio"
+}

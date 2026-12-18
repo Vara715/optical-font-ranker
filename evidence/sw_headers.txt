@@ -1,0 +1,24 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 32776
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="sw.js"
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.razorpay.com https://www.googletagmanager.com https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: blob: https://fonts.gstatic.com; connect-src 'self' data: blob: https://*.razorpay.com https://www.google-analytics.com https://region1.google-analytics.com https://www.google.com https://plausible.io; worker-src 'self' blob:; frame-src https://*.razorpay.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+content-type: application/javascript; charset=utf-8
+cross-origin-opener-policy: same-origin-allow-popups
+date: Thu, 17 Dec 2026 07:43:06 GMT
+etag: "917e2d9988e45942cf7dc9b1a2eb7127"
+last-modified: Wed, 16 Dec 2026 22:36:49 GMT
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(self "https://api.razorpay.com" "https://checkout.razorpay.com")
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: DENY
+x-matched-path: /sw.js
+x-vercel-cache: HIT
+x-vercel-id: bom1::hl252-1797493386340-93326714c396
+content-length: 4658
+

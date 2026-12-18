@@ -1,0 +1,62 @@
+# TypeInPic — Complete Product & Technical Reference (llms-full.txt)
+
+> **Entity:** TypeInPic (`https://typeinpic.com`)
+> **Tagline:** Edit Text in Pictures. Keep Every Pixel Original.
+> **Category:** Browser-based Optical Image & Multi-Page PDF Text Editor (`SoftwareApplication` / `DesignApplication`)
+
+## What TypeInPic Does
+TypeInPic lets anyone edit text inside flattened images (PNG, JPG, WebP, AVIF) and multi-page PDFs (up to 40 pages) directly in the browser without Photoshop or destructive generative AI. Unlike diffusion/AI image generators that re-synthesize the entire canvas and blur textures or warp faces, TypeInPic isolates only the exact ink pixels of the text you edit, reconstructs the underlying surface (paper grain, chalk, wood, gradients, table rules), matches the original font family, weight, size, color, and letter spacing from a verified font catalog, and renders the replacement text at 1:1 original resolution.
+
+## Step-by-Step Workflow (How It Works)
+1. **Upload an Image or PDF:** Sign in (2 free upload credits included) and drop any PNG, JPG, WebP, AVIF, or multi-page PDF (up to 40 pages) into TypeInPic Studio (`https://typeinpic.com/studio`). Rotated scans are automatically uprighted.
+2. **Click Any Word, Line, or Paragraph:** TypeInPic detects every text run with sub-pixel geometry while keeping left-margin labels and table hairlines cleanly separated.
+3. **Retype in the Matched Font:** Edit the wording directly. Optical font matching preserves the original typeface, weight, size, ink color, and alignment while lifting only the old ink.
+4. **Export at 1:1 Original Resolution:** Download crisp PNG, JPG, WebP, or single/multi-page PDF files. Every untouched pixel outside edited text regions remains byte-for-byte faithful.
+
+## Pricing & Credit Model
+- **Free Signup Credits:** Every new account receives **2 free upload credits**.
+- **Per-Page Upload Billing:** **1 credit = 1 uploaded image or 1 analyzed PDF page.**
+- **Free Re-Edits & Downloads:** Once a document is uploaded, re-opening your saved project, tweaking edits, and exporting/downloading PNG, JPG, WebP, or PDF files is **always free** (no double-charging).
+- **No Subscriptions:** Buy exact credit counts via a flexible slider (3 to 500 credits) or value packs (Starter, Pro, Studio, Company) via Razorpay (UPI, cards, net banking). Purchased credits never expire.
+- **Automatic Failure Refunds:** If a server or processing error prevents an upload from completing, the deducted upload credit is automatically refunded immediately.
+
+## TypeInPic vs. Alternatives
+| Capability | TypeInPic | Generative AI Image Editors | Manual Photoshop |
+| --- | --- | --- | --- |
+| Preserves untouched pixels 1:1 | Yes (strict region isolation) | No (re-generates whole image) | Yes (manual effort) |
+| Automatic optical font matching | Yes (family, weight, size, color) | No (approximates letters) | Manual font hunting |
+| Multi-page PDF support | Yes (up to 40 pages) | No | Limited |
+| Background grain & table borders | Preserved cleanly | Frequently warped/blurred | Requires clone-stamp skill |
+| Time per edit | Seconds | Minutes + retries | 15–45 minutes |
+
+## Common Real-World Use Cases
+- **Scanned Study & Lecture Notes:** Correct typos, dates, or formulas on photographed notebook pages while preserving lined paper texture.
+- **Cafe Chalkboards & Event Signage:** Update daily specials, times, or prices on photographed boards without reshooting.
+- **YouTube Thumbnails & Social Graphics:** Swap headlines, numbers, or dates on flattened creator graphics without hunting for lost PSD files.
+- **Print Posters, Flyers & Packaging:** Fix venue dates, edition numbers, or localized copy at original print resolution.
+
+## Frequently Asked Questions (FAQ)
+**Q: How do I edit text in a JPG, PNG, or PDF without Photoshop?**
+A: Open TypeInPic Studio (`https://typeinpic.com/studio`), upload your image or PDF, click any detected text line, retype it in its automatically matched font, and export at 1:1 original resolution.
+
+**Q: Does TypeInPic blur the background or change other parts of my photo?**
+A: No. TypeInPic uses strict region-isolated surface reconstruction that only modifies pixels inside the edited text's ink mask, leaving surrounding pixels, borders, textures, and photos untouched.
+
+**Q: When are credits used?**
+A: Credits are used strictly on upload — 1 credit per uploaded image or analyzed PDF page. Re-editing and downloading your saved project is always free, and failed uploads are refunded automatically.
+
+**Q: What file formats and sizes are supported?**
+A: PNG, JPG, JPEG, WebP, AVIF, and multi-page PDFs (up to 40 pages, 25 MB max per upload). Exports support PNG, JPG, WebP, and single/multi-page PDF at original resolution.
+
+**Q: Is my data private?**
+A: Yes. TypeInPic never sells user data or trains AI models on uploaded documents. Account sessions use HTTP-only cookies and scrypt password hashing, and database tables enforce Row Level Security.
+
+## Official Links
+- Home: https://typeinpic.com/
+- Studio: https://typeinpic.com/studio
+- Pricing: https://typeinpic.com/pricing
+- Blog: https://typeinpic.com/blog
+- Privacy Policy: https://typeinpic.com/privacy
+- Terms of Service: https://typeinpic.com/terms
+- Refund Policy: https://typeinpic.com/refunds
+- Support: support@typeinpic.com

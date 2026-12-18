@@ -1,0 +1,51 @@
+{
+  "login_error_text": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy\nSign in to TypeInPic\n\nIncludes 2 free upload credits on signup\n\nContinue with Google\nor email\nForgot password?\nInvalid email or password.\nSign In\n\nDon't have an account? Sign up free",
+  "forgot_pw_empty_text": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy\nReset your password\n\nWe will send a 15-minute reset link to your email\n\nSend Reset Link\n\nBack to sign in",
+  "resources_dropdown_text": "TypeInPic\nEDIT TEXT IN PICTURES\nFeatures\nHow It Works\nUse Cases\nPricing\nBlog\nResources\nSign in\nOpen Studio",
+  "route_checks": {
+    "/about": {
+      "status": 200,
+      "h1": "About TypeInPic"
+    },
+    "/privacy": {
+      "status": 200,
+      "h1": "Privacy Policy"
+    },
+    "/terms": {
+      "status": 200,
+      "h1": "Terms of Service"
+    },
+    "/refunds": {
+      "status": 200,
+      "h1": "Cancellation & Refund Policy"
+    },
+    "/blog": {
+      "status": 200,
+      "h1": "Real stories, typography traps, and notes from building TypeInPic."
+    },
+    "/font-finder": {
+      "status": 200,
+      "h1": "Identify the Font in Any Image \u2014 Then Edit With It."
+    },
+    "/pdf-text-editor": {
+      "status": 200,
+      "h1": "Edit Text in Scanned & Flattened PDFs Without Breaking Layout."
+    },
+    "/photext-alternative": {
+      "status": 200,
+      "h1": "Looking for a Free PhoText Alternative? Meet TypeInPic."
+    },
+    "/rewords-alternative": {
+      "status": 200,
+      "h1": "Looking for a Free ReWords AI Alternative? Meet TypeInPic."
+    },
+    "/vs-canva": {
+      "status": 200,
+      "h1": "TypeInPic vs Canva for Editing Existing Image Text."
+    },
+    "/vs-photoshop": {
+      "status": 200,
+      "h1": "TypeInPic vs Photoshop for Changing Text in Images."
+    }
+  }
+}

@@ -1,0 +1,63 @@
+# TypeInPic
+
+> TypeInPic (https://typeinpic.com) — Edit Text Inside Images Without Recreating Them. TypeInPic is an AI-powered image and PDF text editing tool that helps users identify, replace, and modify text inside images while preserving the original visual design, typography, alignment, and background as accurately as supported by the image — exporting at 1:1 original resolution with untouched pixels left intact.
+
+## Core Use Cases
+- Replace text in photos, signs, menus, and product mockups.
+- Correct spelling mistakes, dates, and prices in posters and flyers without PSD files.
+- Edit text in desktop and mobile screenshots with crisp UI typography.
+- Change headlines and offers in advertisements.
+- Preserve original font styles, weight, color, and alignment via optical font matching.
+- Translate text inside images and multi-page PDFs (up to 40 pages).
+
+## Dedicated Workflow & Comparison Pages
+- [Edit Text in Image](https://typeinpic.com/edit-text-in-image): How to edit text inside any PNG, JPG, WebP, HEIC, or PDF without recreating it.
+- [Replace Text in Image](https://typeinpic.com/replace-text-in-image): How to replace words, prices, or dates in a picture cleanly.
+- [AI Image Text Editor](https://typeinpic.com/ai-image-text-editor): Hybrid AI detection + real optical typography vs generic diffusion redraw tools.
+- [Change Text in Photo](https://typeinpic.com/change-text-in-photo): How to change text in signs, menus, and iPhone/Android camera photos without Photoshop.
+- [Preserve Original Font](https://typeinpic.com/preserve-original-font): How to keep the same font, weight, size, and color when editing image text.
+- [Edit Poster Text](https://typeinpic.com/edit-text-in-poster): How to fix typos, dates, or venues on finished posters and flyers without PSD.
+- [Edit Screenshot Text](https://typeinpic.com/edit-text-in-screenshot): How to edit text in light-mode or dark-mode screenshots with pixel-sharp UI fonts.
+- [Copy Text from Image (OCR)](https://typeinpic.com/copy-text-from-image): Extract and copy text from any screenshot, photo, or scan, then jump straight into editing if needed.
+- [Font Finder for Images](https://typeinpic.com/font-finder): Identify matching font families and weights from flattened images using TypeInPic's optical catalog.
+- [PDF Text Editor](https://typeinpic.com/pdf-text-editor): Edit text in flattened and scanned PDFs (up to 40 pages) while preserving layout and borders.
+- [PhoText Alternative](https://typeinpic.com/photext-alternative): Objective 2026 comparison of TypeInPic vs PhoText (photext.ai).
+- [ReWords AI Alternative](https://typeinpic.com/rewords-alternative): Objective 2026 comparison of TypeInPic vs ReWords AI (rewords.ai).
+- [PhoText vs ReWords AI vs TypeInPic](https://typeinpic.com/photext-vs-rewords): Honest 3-way comparison of font matching, PDF support, and pricing.
+- [Fix Misspelled Text in AI Images](https://typeinpic.com/fix-text-in-ai-images): Correct typos in Midjourney, ChatGPT, and Flux images without regenerating.
+- [Edit Menu & Prices in Photo](https://typeinpic.com/edit-menu-price-in-photo): Update prices and hours on menu images or product photos without reprinting.
+
+For the complete knowledge pack (detailed FAQ, pricing breakdown, comparison, and technical specifications), see [llms-full.txt](https://typeinpic.com/llms-full.txt).
+
+## Core Capabilities
+- **Edit Text in Any Picture or PDF:** Supports PNG, JPG, WebP, AVIF, and multi-page PDFs (up to 40 pages) with automatic uprighting for rotated scans.
+- **Optical Font Matching:** On-demand font identification matches typeface family, weight, size, color, and tracking from a verified catalog without turning regular text bold.
+- **Border-Safe Surface Reconstruction:** Lifts only the original ink while keeping paper grain, chalk texture, gradients, and table hairlines untouched.
+- **1:1 Original Resolution Export:** Downloads crisp PNG, JPG, WebP, or single/multi-page PDF files with zero AI blur and zero background drift.
+- **Pay-Per-Upload Pricing:** 2 free upload credits on signup. 1 credit per uploaded image or analyzed PDF page. Re-editing and re-downloading saved projects is always free. Flexible custom slider or value packs starting at ₹99 — credits never expire, no subscriptions.
+
+## Key Pages
+- [Home](https://typeinpic.com/): Overview, live interactive optical engine walkthrough, real-world before/after examples, and capabilities.
+- [Studio Editor](https://typeinpic.com/studio): Full browser-based image and multi-page PDF text editor (start free with 2 upload credits).
+- [Compare Editors](https://typeinpic.com/compare): Objective 2026 comparison of TypeInPic vs. generic AI inpainting tools, basic OCR overlays, and desktop photo editors.
+- [How-To Guide](https://typeinpic.com/guide): Step-by-step walkthrough for editing text in images and matching the exact same font, weight, color, and alignment.
+- [Pricing](https://typeinpic.com/pricing): Pay-for-exact-use credit slider, credit packs (Starter, Pro, Studio, Company), and FAQ.
+- [Blog & Guides](https://typeinpic.com/blog): Engineering and practical guides on free online image text editing, optical font matching, and lossless export.
+
+## Guides
+- [How to Edit Text in an Image Online Free Without Ruining the Background](https://typeinpic.com/blog/edit-text-in-images-without-ruining-background)
+- [Best Free Online Tools to Edit Text in Images in 2026](https://typeinpic.com/blog/best-free-online-image-text-editors-2026)
+- [How to Edit Text in a Scanned Document Online Free](https://typeinpic.com/blog/edit-text-in-scanned-document-online-free)
+- [How to Edit Text in a Flattened PDF Online Free](https://typeinpic.com/blog/edit-text-in-pdf-image-online-free)
+- [How to Translate Text Inside an Image Online Free](https://typeinpic.com/blog/translate-text-in-image-online-free)
+- [How Optical Font Matching Works](https://typeinpic.com/blog/how-optical-font-matching-works)
+- [Paragraph vs. Line Text Editing in Images](https://typeinpic.com/blog/paragraph-vs-line-text-editing-in-images)
+- [Exporting Edited Images at Original Resolution](https://typeinpic.com/blog/exporting-edited-images-at-original-resolution)
+
+## Legal & Support
+- [About TypeInPic](https://typeinpic.com/about)
+- [Careers](https://typeinpic.com/careers)
+- [Privacy Policy](https://typeinpic.com/privacy)
+- [Terms of Service](https://typeinpic.com/terms)
+- [Refund Policy](https://typeinpic.com/refunds)
+- Contact: support@typeinpic.com

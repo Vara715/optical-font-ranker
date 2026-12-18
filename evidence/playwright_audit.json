@@ -1,0 +1,811 @@
+{
+  "timestamp": "2026-12-17 13:09:54 IST",
+  "pages": {
+    "landing_desktop": {
+      "url": "https://typeinpic.com/",
+      "final_url": "https://typeinpic.com/",
+      "status": 200,
+      "dom_ms": 1165.6,
+      "settled_ms": 2469.3,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "TypeInPic \u2014 Edit Text in Image Online Free (Keep Exact Font)",
+        "h1": "Edit Text in Image. Keep the Exact Font.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 10987,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 18,
+        "brokenImgs": [
+          "https://typeinpic.com/landing/neu-cap-proof.jpg",
+          "https://typeinpic.com/landing/neu-cap-vinyl.jpg",
+          "https://typeinpic.com/landing/neu-cap-canister.jpg",
+          "https://typeinpic.com/landing/usecases/notes_before.jpg",
+          "https://typeinpic.com/landing/usecases/notes_after.jpg",
+          "https://typeinpic.com/landing/usecases/chalkboard_before.jpg",
+          "https://typeinpic.com/landing/usecases/chalkboard_after.jpg",
+          "https://typeinpic.com/landing/usecases/thumbnail_before.jpg",
+          "https://typeinpic.com/landing/usecases/thumbnail_after.jpg",
+          "https://typeinpic.com/landing/usecases/poster_before.jpg",
+          "https://typeinpic.com/landing/usecases/poster_after.jpg"
+        ],
+        "ttfbMs": 74,
+        "domInteractiveMs": 1162,
+        "loadEventMs": 1465
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [],
+      "screenshot": "/data/submission/evidence/landing_desktop.png"
+    },
+    "pricing_desktop": {
+      "url": "https://typeinpic.com/pricing",
+      "final_url": "https://typeinpic.com/pricing",
+      "status": 200,
+      "dom_ms": 140.6,
+      "settled_ms": 1329.1,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Pricing \u2014 2 Free Upload Credits & Pay-As-You-Go | TypeInPic",
+        "h1": "Pay only for what you use.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 2873,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 81,
+        "domInteractiveMs": 138,
+        "loadEventMs": 324
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/pricing_desktop.png"
+    },
+    "studio_desktop": {
+      "url": "https://typeinpic.com/studio",
+      "final_url": "https://typeinpic.com/studio",
+      "status": 200,
+      "dom_ms": 200.6,
+      "settled_ms": 1306.2,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Free Online Image & PDF Text Editor Studio | TypeInPic",
+        "h1": "Edit text in any image or PDF.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 111,
+        "domInteractiveMs": 197,
+        "loadEventMs": 301
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/studio_desktop.png"
+    },
+    "compare_desktop": {
+      "url": "https://typeinpic.com/compare",
+      "final_url": "https://typeinpic.com/compare",
+      "status": 200,
+      "dom_ms": 177.9,
+      "settled_ms": 1438.9,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Compare Image Text Editors (2026) | TypeInPic",
+        "h1": "How TypeInPic compares to other ways to edit text in images.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 2414,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 148,
+        "domInteractiveMs": 175,
+        "loadEventMs": 433
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/compare_desktop.png"
+    },
+    "guide_desktop": {
+      "url": "https://typeinpic.com/guide",
+      "final_url": "https://typeinpic.com/guide",
+      "status": 200,
+      "dom_ms": 108.8,
+      "settled_ms": 1204.0,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "How to Edit Text in Images Keeping the Same Font | TypeInPic",
+        "h1": "How to edit text in any image while keeping the exact same font.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 3348,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 71,
+        "domInteractiveMs": 107,
+        "loadEventMs": 200
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/guide_desktop.png"
+    },
+    "careers_desktop": {
+      "url": "https://typeinpic.com/careers",
+      "final_url": "https://typeinpic.com/careers",
+      "status": 200,
+      "dom_ms": 113.4,
+      "settled_ms": 1198.3,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Careers \u2014 Internships & Job Offers | TypeInPic",
+        "h1": "Build something sharp with us at TypeInPic.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 3087,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 90,
+        "domInteractiveMs": 112,
+        "loadEventMs": 193
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/careers_desktop.png"
+    },
+    "hi_desktop": {
+      "url": "https://typeinpic.com/hi",
+      "final_url": "https://typeinpic.com/hi",
+      "status": 200,
+      "dom_ms": 142.2,
+      "settled_ms": 1233.4,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "\u092b\u094b\u091f\u094b \u092e\u0947\u0902 \u091f\u0947\u0915\u094d\u0938\u094d\u091f \u090f\u0921\u093f\u091f \u0915\u0930\u0947\u0902 \u2014 \u0935\u0939\u0940 \u092b\u0949\u0928\u094d\u091f | TypeInPic",
+        "h1": "\u092b\u094b\u091f\u094b \u092e\u0947\u0902 \u091f\u0947\u0915\u094d\u0938\u094d\u091f \u090f\u0921\u093f\u091f \u0915\u0930\u0947\u0902\u0964 \u0935\u0939\u0940 \u0905\u0938\u0932\u0940 \u092b\u0949\u0928\u094d\u091f \u0930\u0916\u0947\u0902\u0964",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 2350,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 104,
+        "domInteractiveMs": 140,
+        "loadEventMs": 228
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/hi_desktop.png"
+    },
+    "404_desktop": {
+      "url": "https://typeinpic.com/nonexistent-qa-check-xyz",
+      "final_url": "https://typeinpic.com/nonexistent-qa-check-xyz",
+      "status": 404,
+      "dom_ms": 203.2,
+      "settled_ms": 1415.3,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "TypeInPic \u2014 Edit Text in Pictures. Keep Every Pixel Original.",
+        "h1": "That page isn't in the archive.",
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 1559,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 172,
+        "domInteractiveMs": 201,
+        "loadEventMs": 409
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/404_desktop.png"
+    },
+    "landing_mobile": {
+      "url": "https://typeinpic.com/",
+      "final_url": "https://typeinpic.com/",
+      "status": 200,
+      "dom_ms": 1179.5,
+      "settled_ms": 2456.9,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "TypeInPic \u2014 Edit Text in Image Online Free (Keep Exact Font)",
+        "h1": "Edit Text in Image. Keep the Exact Font.",
+        "innerWidth": 390,
+        "docScrollWidth": 390,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 17049,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 18,
+        "brokenImgs": [
+          "https://typeinpic.com/landing/neu-cap-storefront.jpg",
+          "https://typeinpic.com/landing/neu-cap-proof.jpg",
+          "https://typeinpic.com/landing/neu-cap-vinyl.jpg",
+          "https://typeinpic.com/landing/neu-cap-canister.jpg",
+          "https://typeinpic.com/landing/usecases/notes_before.jpg",
+          "https://typeinpic.com/landing/usecases/notes_after.jpg",
+          "https://typeinpic.com/landing/usecases/chalkboard_before.jpg",
+          "https://typeinpic.com/landing/usecases/chalkboard_after.jpg",
+          "https://typeinpic.com/landing/usecases/thumbnail_before.jpg",
+          "https://typeinpic.com/landing/usecases/thumbnail_after.jpg",
+          "https://typeinpic.com/landing/usecases/poster_before.jpg",
+          "https://typeinpic.com/landing/usecases/poster_after.jpg"
+        ],
+        "ttfbMs": 71,
+        "domInteractiveMs": 1177,
+        "loadEventMs": 1454
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [],
+      "screenshot": "/data/submission/evidence/landing_mobile.png"
+    },
+    "pricing_mobile": {
+      "url": "https://typeinpic.com/pricing",
+      "final_url": "https://typeinpic.com/pricing",
+      "status": 200,
+      "dom_ms": 130.8,
+      "settled_ms": 1271.5,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Pricing \u2014 2 Free Upload Credits & Pay-As-You-Go | TypeInPic",
+        "h1": "Pay only for what you use.",
+        "innerWidth": 390,
+        "docScrollWidth": 390,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 4560,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 93,
+        "domInteractiveMs": 129,
+        "loadEventMs": 267
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/pricing_mobile.png"
+    },
+    "studio_mobile": {
+      "url": "https://typeinpic.com/studio",
+      "final_url": "https://typeinpic.com/studio",
+      "status": 200,
+      "dom_ms": 157.2,
+      "settled_ms": 1255.1,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Free Online Image & PDF Text Editor Studio | TypeInPic",
+        "h1": "Edit text in any image or PDF.",
+        "innerWidth": 390,
+        "docScrollWidth": 390,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 832,
+            "clientHeight": 788,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 89,
+        "domInteractiveMs": 155,
+        "loadEventMs": 252
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/studio_mobile.png"
+    },
+    "compare_mobile": {
+      "url": "https://typeinpic.com/compare",
+      "final_url": "https://typeinpic.com/compare",
+      "status": 200,
+      "dom_ms": 122.9,
+      "settled_ms": 1179.8,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "Compare Image Text Editors (2026) | TypeInPic",
+        "h1": "How TypeInPic compares to other ways to edit text in images.",
+        "innerWidth": 390,
+        "docScrollWidth": 390,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 3617,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 80,
+        "domInteractiveMs": 121,
+        "loadEventMs": 175
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/compare_mobile.png"
+    },
+    "guide_mobile": {
+      "url": "https://typeinpic.com/guide",
+      "final_url": "https://typeinpic.com/guide",
+      "status": 200,
+      "dom_ms": 466.0,
+      "settled_ms": 1732.1,
+      "load_timed_out": false,
+      "metrics": {
+        "htmlLang": "en",
+        "title": "How to Edit Text in Images Keeping the Same Font | TypeInPic",
+        "h1": "How to edit text in any image while keeping the exact same font.",
+        "innerWidth": 390,
+        "docScrollWidth": 390,
+        "bodyOverflow": "hidden",
+        "scrollables": [
+          {
+            "tag": "DIV",
+            "scrollHeight": 5380,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          }
+        ],
+        "horizontalOverflow": false,
+        "imgCount": 2,
+        "brokenImgs": [],
+        "ttfbMs": 421,
+        "domInteractiveMs": 464,
+        "loadEventMs": 727
+      },
+      "console": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 ()"
+        }
+      ],
+      "page_errors": [],
+      "failed_requests": [
+        {
+          "url": "https://typeinpic.com/api/auth/me",
+          "method": "GET",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "screenshot": "/data/submission/evidence/guide_mobile.png"
+    }
+  },
+  "interactions": {
+    "studio_anonymous_dom": {
+      "bodyText": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy",
+      "inputs": [
+        {
+          "type": "file",
+          "accept": "image/*,.png,.jpg,.jpeg,.webp,application/pdf,.pdf",
+          "placeholder": ""
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "testid": "theme-toggle-btn",
+          "disabled": false,
+          "aria": "Switch to Dark Studio"
+        },
+        {
+          "text": "Sign in",
+          "testid": "header-signin-btn",
+          "disabled": false,
+          "aria": null
+        },
+        {
+          "text": "Open project",
+          "testid": "open-project-btn",
+          "disabled": false,
+          "aria": "Open project"
+        },
+        {
+          "text": "Open File",
+          "testid": null,
+          "disabled": false,
+          "aria": null
+        },
+        {
+          "text": "Sign In",
+          "testid": "upload-gate-signin-btn",
+          "disabled": false,
+          "aria": null
+        }
+      ]
+    },
+    "studio_theme_toggle": {
+      "theme_after_click": "dark"
+    },
+    "studio_open_file_unauth_text": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy\nSign in to TypeInPic\n\nIncludes 2 free upload credits on signup\n\nContinue with Google\nor email\nForgot password?\nSign In\n\nDon't have an account? Sign up free",
+    "signin_modal": {
+      "text": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy\nSign in to TypeInPic\n\nIncludes 2 free upload credits on signup\n\nContinue with Google\nor email\nForgot password?\nSign In\n\nDon't have an account? Sign up free",
+      "inputs": [
+        {
+          "type": "file",
+          "name": "",
+          "placeholder": "",
+          "aria": null
+        },
+        {
+          "type": "email",
+          "name": "",
+          "placeholder": "Email address",
+          "aria": null
+        },
+        {
+          "type": "password",
+          "name": "",
+          "placeholder": "Password",
+          "aria": null
+        }
+      ],
+      "buttons": [
+        "Sign in",
+        "Open project",
+        "Open File",
+        "Sign In",
+        "Continue with Google",
+        "Forgot password?",
+        "Sign In",
+        "Sign up free"
+      ]
+    },
+    "signin_tab_Password": "TypeInPic\nSTUDIO\nHome\nPricing\nBlog\nSign in\nOpen project\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nSign in required to upload. Includes 2 free upload credits on signup.\nSign In\nPrivacy Policy\nTerms of Service\nRefund Policy\nReset your password\n\nWe will send a 15-minute reset link to your email\n\nSend Reset Link\n\nBack to sign in",
+    "pricing_slider": [
+      {
+        "preset": "5",
+        "card_text": "CUSTOM AMOUNT\nMicro Top-Up\n5 generations"
+      },
+      {
+        "preset": "10",
+        "card_text": "CUSTOM AMOUNT\nQuick Pack\n10 generations"
+      },
+      {
+        "preset": "25",
+        "card_text": "CUSTOM AMOUNT\nStarter Value\n25 generations"
+      },
+      {
+        "preset": "50",
+        "card_text": "CUSTOM AMOUNT\nStarter Value\n50 generations"
+      },
+      {
+        "preset": "100",
+        "card_text": "CUSTOM AMOUNT\nPro Volume\n100 generations"
+      },
+      {
+        "preset": "200",
+        "card_text": "CUSTOM AMOUNT\nPro Volume\n200 generations"
+      },
+      {
+        "preset": "500",
+        "card_text": "CUSTOM AMOUNT\nStudio Scale\n500 generations"
+      },
+      {
+        "preset": "3_via_range",
+        "card_text": "CUSTOM AMOUNT\nMicro Top-Up\n3 generations"
+      }
+    ],
+    "pricing_buy_unauth_text": "TypeInPic\nEDIT TEXT IN PICTURES\nFeatures\nHow It Works\nUse Cases\nPricing\nBlog\nResources\nSign in\nOpen Studio\nCHRISTMAS 2026\n30% off all credit packs & custom top-ups through Dec 31 \u00b7 Credits never expire\nSIMPLE, ONE-TIME PRICING\nPay only for what you use.\n\nStart with 2 free full-resolution generations. Top up any exact count \u2014 no subscriptions, credits never expire.\n\n2 free on signup\nNo credit card required\nAuto-refund on failed exports\nTry free in Studio\nCUSTOM AMOUNT\nMicro Top-Up\n3 generations\n\u20b999\n\u20b969\n\u20b923.0 / gen\n\nSave 84% vs ~\u20b9425 on rival editors\n\n3\n25\n100\n300\n500\n5\n10\n25\n50\n100\n200\n500\n\nSmaller counts carry a higher per-image rate; slide right to unlock volume pricing down to \u20b99.0/gen. Razorpay UPI & Cards.\n\nBuy 3 generations \u2014 \u20b969\nREADY-MADE PACKS\nOr pick a curated credit pack.\nSTARTER PACK\n30% OFF\n\u20b9349\n\u20b9499\n/ 25 generations\n\u20b914.0/gen\n25 full-resolution 1:1 exports\nOptical font matching & partial styling\nCredits never expire \u00b7 Zero subscription\nAuto-refund on any failed export\nGet Starter Pack\nPRO PACK\n30% OFF \u00b7 POPULAR\n\u20b9979\n\u20b91,399\n/ 100 generations\n\u20b99.8/gen\n100 full-resolution 4K exports\n58% lower per-gen rate vs micro top-up\nWhole-paragraph, line & multi-page PDF\nInstant Razo",
+    "mobile_landing_nav": {
+      "headerText": "TypeInPic\nEDIT TEXT IN PICTURES",
+      "headerHeight": 65,
+      "buttons": [
+        {
+          "text": "TypeInPic\nEDIT TEXT IN PICTURES",
+          "aria": null,
+          "href": "/",
+          "w": 180,
+          "h": 40
+        },
+        {
+          "text": "Features",
+          "aria": null,
+          "href": "/#capabilities",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "How It Works",
+          "aria": null,
+          "href": "/#workflow",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "Use Cases",
+          "aria": null,
+          "href": "/#use-cases",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "Pricing",
+          "aria": null,
+          "href": "/pricing",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "Blog",
+          "aria": null,
+          "href": "/blog",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "Resources",
+          "aria": null,
+          "href": null,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "Sign in",
+          "aria": null,
+          "href": null,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "Open Studio",
+          "aria": null,
+          "href": "/studio",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "text": "",
+          "aria": "Toggle navigation menu",
+          "href": null,
+          "w": 40,
+          "h": 40
+        }
+      ]
+    },
+    "studio_mobile_dom": {
+      "bodyText": "Sign in\nSTUDIO WORKSPACE \u00b7 1:1 ORIGINAL RESOLUTION\nEdit text in any image or PDF.\n\nUpload a poster, scan, or document. Click any word or paragraph to retype in its matched typeface.\n\nDrop an image or PDF here\n\nOriginal pixels and borders remain untouched outside edited regions\n\nOpen File\n\nPNG \u00b7 JPG \u00b7 WEBP \u00b7 PDF UP TO 40 PAGES\n\nPrivacy Policy\nTerms of Service\nRefund Policy",
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390
+    }
+  }
+}
